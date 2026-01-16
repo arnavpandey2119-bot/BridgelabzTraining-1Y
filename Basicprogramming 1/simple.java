@@ -1,0 +1,10 @@
+class simple{
+public static void main(String []args)
+{
+int p = 1000;
+double r = 2.5;
+int t = 1;
+double SI = p*r*t/100;
+System.out.println("Simple Intrest "+SI);
+}
+}
